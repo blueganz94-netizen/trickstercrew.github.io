@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>⚔️ Trickster Crew</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="bg-gradient"></div>
+<canvas id="particles"></canvas>
+
+<button class="hamburger" id="hamburger" aria-label="Menu">
+  <i class="fas fa-bars"></i>
+</button>
+<div class="sidebar-overlay" id="overlay"></div>
+
+<!-- ─── SIDEBAR ─────────────────────────────────── -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <span class="logo-icon"style="background:transparent" > <img src="logo.png" height="140px" width="200px"> </span>
+    <h1>Trickster</h1>
+    <span>REBELLION</span>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-label">Navigation</div>
+    <div class="nav-item active" data-page="crew">
+      <i class="fas fa-users nav-icon"></i>
+      <span>Crew</span>
+      <div class="active-dot"></div>
+    </div>
+    <div class="nav-item" data-page="warteam">
+      <i class="fas fa-shield-halved nav-icon"></i>
+      <span>War Team</span>
+      <span class="nav-badge">5</span>
+    </div>
+  </nav>
+  <div class="sidebar-footer">
+    <button class="btn-theme" id="themeToggle">
+      <i class="fas fa-moon" id="themeIcon"></i>
+      <span id="themeLabel">Dark Mode</span>
+    </button>
+    <a href="https://discord.gg/tMwQguyS6f" target="_blank" class="btn-discord">
+      <i class="fab fa-discord"></i>
+      Discord Server
+    </a>
+  </div>
+</aside>
+
+<!-- ─── MAIN CONTENT ─────────────────────────────── -->
+<main class="main">
+
+  <!-- ══ CREW PAGE ══════════════════════════════════ -->
+  <section class="page active" id="page-crew">
+    <div class="page-header">
+      <div class="eyebrow"><i class="fas fa-star"></i> Crew Information</div>
+      <h2>JOIN TRICKSTER</h2>
+
+    </div>
+
+    <div class="stats-banner">
+      <div class="stat-card"><div class="s-icon">⚔️</div><div class="s-num">5</div><div class="s-label">War Teams</div></div>
+      <div class="stat-card"><div class="s-icon">👥</div><div class="s-num">1K+</div><div class="s-label">Server Members</div></div>
+      <div class="stat-card"> <div class="s-num">War logs</div> <br> <div class="s-icon">Win : 282 <br> Lose : 23 <br> Match : 305</div> <div class="s-label"></div></div>
+      <div class="stat-card"><div class="s-num">1v1 logs</div> <br> <div class="s-icon">Win : 79 <br> Lose : 6 <br> Match : 86</div><div class="s-label"></div></div>
+    </div>
+
+    <hr class="neon-divider"/>
+
+    <div class="crew-grid">
+
+      <!-- Card 1: Info Crew -->
+      <div class="glass-card crew-card">
+        <div class="crew-card-header">
+          <div><img src="logo.png" height="80px" width="120px"></div>
+          <div class="crew-title">
+            <h3>TRICKSTER</h3>
+            <span>Active Crew</span>
+          </div>
+        </div>
+        <div class="crew-section">
+          <h4><i class="fas fa-crown"></i> Role List</h4>
+          <ul class="role-list">
+            <li class="role-item">
+              <span class="role-name"><i class="fas fa-crown" style="color:#fbbf24"></i> Levi </span>
+              <span class="role-badge badge-captain">Captain</span>
+            </li>
+            <li class="role-item">
+              <span class="role-name"><i class="fas fa-shield" style="color:var(--neon-purple)"></i>Crimson</span>
+              <span class="role-badge badge-vice">Vice Captain</span>
+            </li>
+            <li class="role-item">
+              <span class="role-name"><i class="fas fa-user" style="color:var(--neon-blue)"></i> Crew Member</span>
+              <span class="role-badge badge-member">Core</span>
+            </li>
+          </ul>
+        </div>
+        <div class="crew-section">
+          <h4><i class="fas fa-chart-bar"></i> Requirement</h4>
+          <div class="stat-row">
+            <div class="stat-box">
+              <span class="stat-val">25M - 30M</span>
+              <span class="stat-label">Bounty</span>
+            </div>
+          </div>
+        </div>
+        <div class="crew-section">
+          <h4><i class="fas fa-check-circle"></i> Rules </h4>
+          <div class="req-list">
+            <div class="req-item"><i class="fas fa-clock"></i> Aktif</div>
+            <div class="req-item"><i class="fas fa-heart"></i> Loyal terhadap crew</div>
+            <div class="req-item"><i class="fas fa-peace"></i> Tidak toxic / troll</div>
+            <div class="req-item"><i class="fas fa-headset"></i> Punya Discord</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Cara Join -->
+      <div class="glass-card crew-card">
+        <div class="crew-card-header">
+          <div class="crew-avatar" style="background:linear-gradient(135deg,#06b6d4,#0284c7)">🗒️</div>
+          <div class="crew-title">
+            <h3>CARA JOIN</h3>
+            <span>How To Join</span>
+          </div>
+        </div>
+        <div class="crew-section">
+          <h4><i class="fas fa-list-ol"></i> Langkah Join</h4>
+          <div class="req-list">
+            <div class="req-item"><i class="fas fa-circle-1" style="color:#fbbf24"></i> Join Discord server Trickster</div>
+            <div class="req-item"><i class="fas fa-circle-2" style="color:#fbbf24"></i> Buka channel #JoinCrew & lihat nama captain tiap divisi</div>
+            <div class="req-item"><i class="fas fa-circle-3" style="color:#fbbf24"></i> Buat Tiket</div>
+            <div class="req-item"><i class="fas fa-circle-4" style="color:#fbbf24"></i> Tag & Tunggu balasan Captain</div>
+            <div class="req-item"><i class="fas fa-circle-5" style="color:#fbbf24"></i> Di invite crew oleh captain</div>
+          </div>
+        </div>
+        <div class="crew-section">
+          <h4><i class="fas fa-trophy"></i> Crew </h4>
+          <div class="req-list">
+            <div class="req-item"><i ></i>Main Crew • Levi | 30M Bounty </div>
+            <div class="req-item"><i ></i> Divisi 1 • Crimson | 30M Bounty </div>
+            <div class="req-item"><i ></i> Divisi 2 • Axel | 30M Bounty </div>
+            <div class="req-item"><i ></i> Divisi 3 • Kepler | 25-30M Bounty </div>
+            <div class="req-item"><i ></i> Divisi 4 • Mamzz | 25-30m Bounty </div>
+          </div>
+        </div>
+        <div class="crew-section">
+          <h4><i class="fas fa-info-circle"></i> Status Crew</h4>
+          <div class="stat-row">
+            <div class="stat-box" style="background:rgba(52,211,153,0.08);border-color:rgba(52,211,153,0.2)">
+              <span class="stat-val" style="color:#34d399">OPEN</span>
+              <span class="stat-label">Rekrutmen</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">62/120</span>
+              <span class="stat-label">Slot</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end crew-grid -->
+  </section>
+
+  <!-- ══ WAR TEAM PAGE ══════════════════════════════ -->
+  <section class="page" id="page-warteam">
+    <div class="page-header">
+      <div class="eyebrow"><i class="fas fa-shield-halved"></i> War Division</div>
+      <h2>WAR TEAMS</h2>
+
+    </div>
+
+    <!-- TAB BAR -->
+    <div class="tab-bar">
+      <button class="tab-btn active" data-team="teamZ">Team Z 生</button>
+      <button class="tab-btn" data-team="teamY">Team Y 太</button>
+      <button class="tab-btn" data-team="teamX">Team X 友</button>
+      <button class="tab-btn" data-team="teamS">Team S ネ</button>
+      <button class="tab-btn" data-team="teamA">Team A 么</button>
+    </div>
+
+    <hr class="neon-divider"/>
+
+    <!-- ── TEAM Z ───────────────────────────────── -->
+    <div class="team-section visible" id="teamZ">
+      <div class="team-section-header">
+        <div class="team-icon-lg" style="background:transparent (135deg,#06b6d4,#0284c7);box-shadow:0 0 20px rgb(0, 217, 255)" > <img src="z.png" height="90px" width="90px"> </div>
+        <div class="team-meta">
+          <h3>Team Z | Zenkai 生</h3>
+          <div class="team-kanji">「生命力・無限の力」— Force of Life, Infinite Power</div>
+        </div>
+        <div class="team-stats">
+          <div class="team-stat-pill">
+            <span class="tsp-num">0</span>
+            <span class="tsp-label">Players</span>
+          </div>
+          <div class="team-stat-pill" style="background:rgba(251,191,36,0.08);border-color:rgba(251,191,36,0.2)">
+            <span class="tsp-num" style="color:#fbbf24;text-shadow:0 0 8px #fbbf24">1</span>
+            <span class="tsp-label">Rank</span>
+          </div>
+          <div class="online-indicator"><span class="online-dot"></span> Active</div>
+        </div>
+      </div>
+      <div class="player-grid">
+
+        <div class="player-card">
+          <span class="player-rank rank-1">#1</span>
+          <div class="player-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">
+            ZF
+            <span class="crown-badge">👑</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name">None</div>
+            <div class="player-role-row"><span class="player-role-badge pr-captain">Commander</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="#" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── TEAM Y ───────────────────────────────── -->
+    <div class="team-section" id="teamY">
+      <div class="team-section-header">
+        <div class="team-icon-lg" style="background:transparent (135deg,#06b6d4,#0284c7);box-shadow:0 0 20px rgb(255, 72, 0)" > <img src="y.png" height="90px" width="90px"> </div>
+        <div class="team-meta">
+          <h3>Team Y | Yasuro 太</h3>
+          <div class="team-kanji">「太陽の戦士」— Warriors of the Sun</div>
+        </div>
+        <div class="team-stats">
+          <div class="team-stat-pill">
+            <span class="tsp-num">1</span>
+            <span class="tsp-label">Players</span>
+          </div>
+          <div class="team-stat-pill" style="background:rgba(6,182,212,0.08);border-color:rgba(6,182,212,0.2)">
+            <span class="tsp-num" style="color:var(--neon-blue);text-shadow:0 0 8px var(--neon-blue)">2</span>
+            <span class="tsp-label">Rank</span>
+          </div>
+          <div class="online-indicator"><span class="online-dot"></span> Active</div>
+        </div>
+      </div>
+      <div class="player-grid">
+
+        <div class="player-card">
+          <span class="player-rank rank-1">#1</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="zen.jpg" alt="ZenBash"/>
+  <span class="crown-badge">👑</span>
+</div>
+          <div class="player-info">
+            <div class="player-name">ZenBash</div>
+            <div class="player-role-row"><span class="player-role-badge pr-captain">Commander</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/943831824482828298" class="social-btn social-discord" title="Discord" target="_blank"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@blacklisted_zen" class="social-btn social-tiktok" title="TikTok" target="_blank"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── TEAM X ───────────────────────────────── -->
+    <div class="team-section" id="teamX">
+      <div class="team-section-header">
+        <div class="team-icon-lg" style="background:transparent (135deg,#06b6d4,#0284c7);box-shadow:0 0 20px rgb(234, 0, 255)" > <img src="x.png" height="90px" width="90px"> </div>
+        <div class="team-meta">
+          <h3>Team X | Xeraphine 友</h3>
+          <div class="team-kanji">「滅びの天使」— Angel of Destruction</div>
+        </div>
+        <div class="team-stats">
+          <div class="team-stat-pill">
+            <span class="tsp-num">5</span>
+            <span class="tsp-label">Players</span>
+          </div>
+          <div class="team-stat-pill" style="background:rgba(244,114,182,0.08);border-color:rgba(244,114,182,0.2)">
+            <span class="tsp-num" style="color:var(--neon-pink);text-shadow:0 0 8px var(--neon-pink)">3</span>
+            <span class="tsp-label">Rank</span>
+          </div>
+          <div class="online-indicator"><span class="online-dot"></span> Active</div>
+        </div>
+      </div>
+      <div class="player-grid">
+
+        <div class="player-card">
+          <span class="player-rank rank-1">#1</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="levi.png" alt="levi"/>
+  <span class="crown-badge">👑</span>
+</div>
+          <div class="player-info">
+            <div class="player-name">Levi</div>
+            <div class="player-role-row"><span class="player-role-badge pr-captain">Commander</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1044994009136902276" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@levviroblox" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank rank-2">#2</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="mamz.png" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Mamzz</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1261528423273332850" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@mamzbloxfruit" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank rank-3">#3</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="vin.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Vinz</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1330907348939837440" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@vinduarrr" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#4</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="satoru.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Satoru</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1345757200974614680" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@tz_yx0" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#5</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="rif.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Rifalo</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/990995624189132870" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── TEAM S ───────────────────────────────── -->
+    <div class="team-section" id="teamS">
+      <div class="team-section-header">
+        <div class="team-icon-lg" style="background:transparent (135deg,#06b6d4,#0284c7);box-shadow:0 0 20px rgba(60, 255, 0, 0.993)" > <img src="s.png" height="90px" width="90px"> </div>
+        <div class="team-meta">
+          <h3>Team S | Souta ネ</h3>
+          <div class="team-kanji">「音速の剣」— Sword of Sonic Speed</div>
+        </div>
+        <div class="team-stats">
+          <div class="team-stat-pill">
+            <span class="tsp-num">7</span>
+            <span class="tsp-label">Players</span>
+          </div>
+          <div class="team-stat-pill" style="background:rgba(251,191,36,0.08);border-color:rgba(251,191,36,0.2)">
+            <span class="tsp-num" style="color:#fbbf24;text-shadow:0 0 8px #fbbf24">4</span>
+            <span class="tsp-label">Rank</span>
+          </div>
+          <div class="online-indicator"><span class="online-dot"></span> Active</div>
+        </div>
+      </div>
+      <div class="player-grid">
+
+        <div class="player-card">
+          <span class="player-rank rank-1">#1</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="krit.webp" alt="levi"/>
+  <span class="crown-badge">👑</span>
+</div>
+          <div class="player-info">
+            <div class="player-name">Krit</div>
+            <div class="player-role-row"><span class="player-role-badge pr-captain">Commander</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1452242374615896106" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@ezeatzebra" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank rank-2">#2</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="carnage.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Carnage</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/720592006379732993                                                                       " class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank rank-3">#3</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="fahmi.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Fahmi</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1378260683262791763" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@1xe_won" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#4</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="lylink.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">LylinkChen</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1481444447232458894" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#5</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="saturn.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Saturn</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1462732435052822530" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@kreqok" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+
+        <div class="player-card">
+          <span class="player-rank">#6</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="micel.png" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Michelle</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1456203443080531971" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@micell_67
+            " class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#7</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="goku.jpeg" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Goku</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1195342986704330803" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@rian368914
+            " class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── TEAM A ───────────────────────────────── -->
+    <div class="team-section" id="teamA">
+      <div class="team-section-header">
+        <div class="team-icon-lg" style="background:transparent (135deg,#06b6d4,#0284c7);box-shadow:0 0 20px rgb(252, 0, 0)" > <img src="a.png" height="90px" width="90px"> </div>
+        <div class="team-meta">
+          <h3>Team A | AKIRA 么</h3>
+          <div class="team-kanji">「光の戦士」— Warriors of the Light</div>
+        </div>
+        <div class="team-stats">
+          <div class="team-stat-pill">
+            <span class="tsp-num">7</span>
+            <span class="tsp-label">Players</span>
+          </div>
+          <div class="team-stat-pill" style="background:rgba(52,211,153,0.08);border-color:rgba(52,211,153,0.2)">
+            <span class="tsp-num" style="color:#34d399;text-shadow:0 0 8px #34d399">5</span>
+            <span class="tsp-label">Rank</span>
+          </div>
+          <div class="online-indicator"><span class="online-dot"></span> Active</div>
+        </div>
+      </div>
+      <div class="player-grid">
+
+        <div class="player-card">
+          <span class="player-rank rank-1">#1</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="zhky.webp" alt="levi"/>
+  <span class="crown-badge">👑</span>
+</div>
+          <div class="player-info">
+            <div class="player-name">Zhkyy</div>
+            <div class="player-role-row"><span class="player-role-badge pr-captain">Commander</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1338176604861632603" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@zheszzz" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank rank-2">#2</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="roku.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Roku</div>
+            <div class="player-role-row"><span class="player-role-badge pr-vice">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/896607784928411659" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank rank-3">#3</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="ryu.webp" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Ryuu</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1074981875363360878" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@k4yy66" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#4</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="lndn.jpeg" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Lndn</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1480109284963651717" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@lndnganteng" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <span class="player-rank">#5</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="meh.jpeg" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Mehh</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1141745296573988995" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@mehhvonsilford" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+          <div class="player-card">
+          <span class="player-rank">#6</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="bel.jpeg" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">Elynn</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1462327715284914317" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@bellptriayngsh" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+          <div class="player-card">
+          <span class="player-rank">#7</span>
+<div class="player-avatar" style="background:transparent">
+  <img src="sin.jpeg" alt="mamz"/>
+</div>
+          <div class="player-info">
+            <div class="player-name">EvelynSin</div>
+            <div class="player-role-row"><span class="player-role-badge pr-member">warfighter</span></div>
+          </div>
+          <div class="player-socials">
+            <a href="https://discord.com/users/1272535852353978420" class="social-btn social-discord" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="https://www.tiktok.com/@seinvi1" class="social-btn social-tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section><!-- end warteam page -->
+
+</main>
+
+<script>
+/* ─── PARTICLES ────────────────────────────────────── */
+(function () {
+  const canvas = document.getElementById('particles');
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [];
+
+  function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  window.addEventListener('resize', resize);
+  resize();
+
+  function Particle() { this.reset(); }
+  Particle.prototype.reset = function () {
+    this.x = Math.random() * W; this.y = -20;
+    this.r = Math.random() * 3 + 1;
+    this.speed = Math.random() * 0.5 + 0.2;
+    this.drift = (Math.random() - 0.5) * 0.4;
+    this.opacity = Math.random() * 0.5 + 0.1;
+    this.hue = Math.random() > 0.5 ? 270 : 200;
+  };
+  Particle.prototype.update = function () {
+    this.y += this.speed; this.x += this.drift;
+    if (this.y > H + 20) this.reset();
+  };
+  Particle.prototype.draw = function () {
+    ctx.save(); ctx.globalAlpha = this.opacity;
+    const g = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.r * 3);
+    g.addColorStop(0, `hsla(${this.hue},80%,80%,1)`);
+    g.addColorStop(0.5, `hsla(${this.hue},70%,60%,0.4)`);
+    g.addColorStop(1, `hsla(${this.hue},60%,50%,0)`);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(this.x, this.y, this.r * 3, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+  };
+
+  for (let i = 0; i < 70; i++) { const p = new Particle(); p.y = Math.random() * H; particles.push(p); }
+  (function loop() { ctx.clearRect(0, 0, W, H); particles.forEach(p => { p.update(); p.draw(); }); requestAnimationFrame(loop); })();
+})();
+
+/* ─── NAVIGATION ───────────────────────────────────── */
+document.querySelectorAll('.nav-item[data-page]').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+    item.classList.add('active');
+    const target = item.dataset.page;
+    document.querySelectorAll('.page').forEach(p => {
+      p.classList.remove('active');
+      if (p.id === 'page-' + target) p.classList.add('active');
+    });
+    if (window.innerWidth <= 768) closeSidebar();
+  });
+});
+
+/* ─── SIDEBAR MOBILE ───────────────────────────────── */
+const sidebar   = document.getElementById('sidebar');
+const overlay   = document.getElementById('overlay');
+const hamburger = document.getElementById('hamburger');
+hamburger.addEventListener('click', () => { sidebar.classList.toggle('open'); overlay.classList.toggle('open'); });
+overlay.addEventListener('click', closeSidebar);
+function closeSidebar() { sidebar.classList.remove('open'); overlay.classList.remove('open'); }
+
+/* ─── TAB FILTER ───────────────────────────────────── */
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const teamId = btn.dataset.team;
+    document.querySelectorAll('.team-section').forEach(sec => {
+      sec.id === teamId ? sec.classList.add('visible') : sec.classList.remove('visible');
+    });
+  });
+});
+
+/* ─── THEME TOGGLE ─────────────────────────────────── */
+const themeIcon  = document.getElementById('themeIcon');
+const themeLabel = document.getElementById('themeLabel');
+const html       = document.documentElement;
+function setTheme(t) {
+  html.setAttribute('data-theme', t);
+  localStorage.setItem('theme', t);
+  themeIcon.className  = t === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+  themeLabel.textContent = t === 'dark' ? 'Dark Mode' : 'Light Mode';
+}
+setTheme(localStorage.getItem('theme') || 'dark');
+document.getElementById('themeToggle').addEventListener('click', () => {
+  setTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+});
+
+/* ─── LOAD ANIMATION ───────────────────────────────── */
+document.addEventListener('DOMContentLoaded', () => {
+  document.body.style.opacity = '0';
+  requestAnimationFrame(() => { document.body.style.transition = 'opacity 0.6s ease'; document.body.style.opacity = '1'; });
+});
+</script>
+</body>
+</html>
